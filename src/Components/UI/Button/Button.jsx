@@ -1,5 +1,5 @@
 import React, { Component } from 'react';
-import classes from './Button.css';
+import classes from './Button.module.css';
 
 class Button extends Component{
 
